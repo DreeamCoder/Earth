@@ -5,10 +5,10 @@ A high-performance, interactive 3D Earth visualization built with React and Thre
 ## 📸 Previews
 
 ### Daytime View
-![Daytime View](./day_view.png)
+![Daytime View](./assets/day_view.png)
 
 ### Nighttime View with Blooming City Lights
-![Nighttime View](./night_view.png)
+![Nighttime View](./assets/night_view.png)
 
 ## 🌟 Key Features
 *   **Realistic 3D Rendering:** Uses high-resolution diffuse, normal, and specular maps to render realistic terrain relief, ocean reflectiveness, and atmospheric clouds.
