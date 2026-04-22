@@ -1,0 +1,6 @@
+{
+  "name": "Interactive 3D Earth",
+  "description": "A high-performance, interactive 3D Earth visualization as a single-page application using React and Three.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
